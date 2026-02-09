@@ -1,0 +1,37 @@
+# Root-level gitignore for Spend Manager project
+# Note: spend-manager-backend/ and spend-manager-frontend/ are separate git repos
+
+# Environment files
+.env
+.env.local
+.env.*.local
+*.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Docker
+.docker/
+
+# Local development
+.local/
+
+.claude-flow
+spend-manager-backend
+spend-manager-frontend
